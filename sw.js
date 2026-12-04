@@ -2,7 +2,7 @@
    Naikkan VERSION setiap kali file diperbarui. Cache diberi awalan sendiri agar
    tidak bentrok dengan MPI lain di domain yang sama. */
 const PREFIX = 'mpi-kka-';
-const VERSION = PREFIX + 'v3';
+const VERSION = PREFIX + 'v4';
 const ASSETS = [
   "./",
   "./index.html",
